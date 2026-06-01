@@ -23,8 +23,7 @@ export const About = () => {
           Frontend-focused Full Stack Developer with 2.5 years of experience building scalable, high-performance web applications using React.js, TypeScript, Redux, Node.js, MongoDB, and AWS.
         </p>
         <div className="about__contact center">
-          <a
-            href="https://github.com/YogeshvariS"
+          <a href="https://github.com/YogeshvariS"
             aria-label="github"
             target="_blank"
             rel="noreferrer"
