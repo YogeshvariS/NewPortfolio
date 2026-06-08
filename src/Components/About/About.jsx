@@ -24,7 +24,8 @@ export const About = () => {
           using React.js, TypeScript, Redux, Node.js, MongoDB, and AWS.
         </p>
         <div className="about__contact center">
-          <a href="https://github.com/YogeshvariS"
+          <a 
+            href="https://github.com/YogeshvariS"
             aria-label="github"
             target="_blank"
             rel="noreferrer"
