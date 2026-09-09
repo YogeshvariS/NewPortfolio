@@ -31,6 +31,40 @@ export const Timeline = () => {
           My <span className="different">Timeline 💫</span>
         </h2>
         <VerticalTimeline lineColor={linecolor}>
+          {/* 💼 Freelance Frontend Developer */}
+          <VerticalTimelineElement
+            date={"Mar 2026 - Jun 2026"}
+            contentStyle={{
+              boxShadow: `var(--shadow)`,
+              backgroundColor: `var(--clr-bg)`,
+              textAlign: "center",
+              color: `var(--clr-fg-alt)`,
+            }}
+            contentArrowStyle={{
+              borderRight: "16px solid rgb(33, 150, 243)",
+            }}
+            iconStyle={{
+              backgroundColor: `var(--clr-bg)`,
+              color: `var(--clr-primary)`,
+            }}
+            icon={<WorkIcon />}
+          >
+            <h3 className="vertical-timeline-element-title">
+              Freelance Frontend Developer
+            </h3>
+
+            <h4 className="vertical-timeline-element-subtitle">
+              Independent
+            </h4>
+
+            <p>
+              Delivered responsive UI and feature enhancements using React.js,
+              JavaScript, and Material UI. Integrated REST APIs for dynamic data
+              rendering, resolved frontend and API integration issues, developed reusable
+              components, and managed source code with Git.
+            </p>
+          </VerticalTimelineElement>
+
           {/* 💼 Eccentrix Innovation - StyleForge */}
           <VerticalTimelineElement
             date={"Sept 2025 - Jan 2026"}
