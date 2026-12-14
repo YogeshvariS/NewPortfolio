@@ -44,13 +44,20 @@
 </html>
 <script>
   setTimeout(function () {
-    const myItem1 = document.querySelector(".react-activity-calendar__count");
-    const myItem2 = document.querySelector(
-      ".react-activity-calendar__legend-colors styles_legendColors__1wUi_"
+    const myItem1 = document.querySelector(
+      ".react-activity-calendar__count"
     );
 
-    // console.log(myItem);
-    myItem1.classList.add("dark");
-    myItem2.classList.add("dark");
+    const myItem2 = document.querySelector(
+      ".react-activity-calendar__legend-colors"
+    );
+
+    if (myItem1) {
+      myItem1.classList.add("dark");
+    }
+
+    if (myItem2) {
+      myItem2.classList.add("dark");
+    }
   }, 3000);
 </script>

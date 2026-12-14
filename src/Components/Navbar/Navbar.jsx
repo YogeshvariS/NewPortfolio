@@ -11,11 +11,15 @@ export const Navbar = () => {
   const [showNavList, setShowNavList] = React.useState(false);
 
   const toggleNavList = (id) => {
-    var element = document.getElementById(id);
-    if (element) {
-      element.scrollIntoView();
+    if (typeof id === "string") {
+      const element = document.querySelector(id);
+
+      if (element) {
+        element.scrollIntoView({ behavior: "smooth" });
+      }
     }
-    setShowNavList(!showNavList);
+
+    setShowNavList((prev) => !prev);
   };
   return (
     <>
@@ -70,7 +74,7 @@ export const Navbar = () => {
           <li className="nav__list-item">
             <a
               href="https://drive.google.com/file/d/1X76XwLYQlEMj0aFbq7sFBRw9pQ6KCpj0/view?usp=sharing"
-              onClick={toggleNavList}
+              // onClick={toggleNavList}
               className="link link--nav"
               target="_blank"
               rel="noreferrer"

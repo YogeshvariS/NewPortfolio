@@ -33,7 +33,7 @@ export const Timeline = () => {
         <VerticalTimeline lineColor={linecolor}>
           {/* 💼 Freelance Frontend Developer */}
           <VerticalTimelineElement
-            date={"Mar 2026 - Jun 2026"}
+            date={"Jun 2026 - Nov 2026"}
             contentStyle={{
               boxShadow: `var(--shadow)`,
               backgroundColor: `var(--clr-bg)`,
