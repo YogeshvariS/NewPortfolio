@@ -57,7 +57,7 @@ export const About = () => {
           >
             <LinkedInIcon />
           </a>
-          <a href="https://drive.google.com/file/d/1X76XwLYQlEMj0aFbq7sFBRw9pQ6KCpj0/view?usp=sharing"
+          <a href="https://drive.google.com/file/d/1SU0QkYO5ZaAwtW-wN6UIoQFyIDajyOyv/view?usp=sharing"
             aria-label="github"
             className="link link--icon"
             target="_blank"

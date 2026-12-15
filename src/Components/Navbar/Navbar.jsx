@@ -73,7 +73,7 @@ export const Navbar = () => {
           </li>
           <li className="nav__list-item">
             <a
-              href="https://drive.google.com/file/d/1X76XwLYQlEMj0aFbq7sFBRw9pQ6KCpj0/view?usp=sharing"
+              href="https://drive.google.com/file/d/1SU0QkYO5ZaAwtW-wN6UIoQFyIDajyOyv/view?usp=sharing"
               // onClick={toggleNavList}
               className="link link--nav"
               target="_blank"
