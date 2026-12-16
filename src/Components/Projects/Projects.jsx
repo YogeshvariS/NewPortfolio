@@ -21,6 +21,53 @@ export const Projects = () => {
         <h2 className="section__title different" data-aos="fade-right">
           Projects
         </h2>
+
+        <div className="projects_container">
+          <div className="project">
+            <div className="project_videocontainer">
+              <div data-aos="fade-right">
+                <img
+                  src="https://www.styleforge.store/"
+                  alt="StyleForge"
+                />
+              </div>
+            </div>
+
+            <div className="project_information" data-aos="fade-right">
+              <h2>StyleForge – Fashion E-commerce</h2>
+              <p>
+                StyleForge is a fashion e-commerce platform that allows
+                users to explore fashion products and customize designs
+                with 3D customization features. Worked on developing
+                responsive frontend features using React.js, TypeScript,
+                and JavaScript, along with backend functionality using
+                Node.js, Express.js, and MongoDB. Also contributed to
+                REST API integration, AWS S3 image uploads, and
+                performance optimization.
+              </p>
+
+              <div>
+                <FaReact />
+                <SiNodedotjs />
+                <SiExpress />
+                <SiMongodb />
+              </div>
+
+              <div>
+                <a
+                  href="https://www.styleforge.store/"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <span className="btn btn--outline onbt">
+                    See this Live
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
         <div className="projects_container">
           <div className="project">
             <div className="project_videocontainer">
