@@ -22,27 +22,65 @@ export const Projects = () => {
           Projects
         </h2>
 
+
         <div className="projects_container">
           <div className="project">
             <div className="project_videocontainer">
               <div data-aos="fade-right">
                 <img
-                  src="https://www.styleforge.store/"
-                  alt="StyleForge"
+                  src="https://raw.githubusercontent.com/Yogeshvari2902/Project-Images/main/planetzerone.png"
+                  alt="Planetzerone"
                 />
               </div>
             </div>
 
             <div className="project_information" data-aos="fade-right">
-              <h2>StyleForge – Fashion E-commerce</h2>
+              <h2>Business Website</h2>
               <p>
-                StyleForge is a fashion e-commerce platform that allows
-                users to explore fashion products and customize designs
-                with 3D customization features. Worked on developing
-                responsive frontend features using React.js, TypeScript,
-                and JavaScript, along with backend functionality using
-                Node.js, Express.js, and MongoDB. Also contributed to
-                REST API integration, AWS S3 image uploads, and
+                Developed responsive frontend features using React.js,
+                JavaScript, and Redux. Integrated REST APIs and built
+                reusable components to improve functionality and user experience.
+              </p>
+
+              <div>
+                <FaReact />
+                <SiHtml5 />
+                <SiCss3 />
+                <IoLogoJavascript />
+              </div>
+
+              <div>
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <span className="btn btn--outline onbt">
+                    See this Live
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div className="projects_container">
+          <div className="project">
+            <div className="project_videocontainer">
+              <div data-aos="fade-right">
+              <img
+                src="https://raw.githubusercontent.com/Yogeshvari2902/Project-Images/main/styleforge.png"
+                alt="StyleForge"
+              />
+              </div>
+            </div>
+
+            <div className="project_information" data-aos="fade-right">
+              <h2>StyleForge</h2>
+              <p>
+                Developed responsive e-commerce features with 3D product
+                customization using React.js and TypeScript. Worked on
+                Node.js, Express.js, MongoDB, AWS S3 integration, and
                 performance optimization.
               </p>
 
