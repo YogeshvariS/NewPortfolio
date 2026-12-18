@@ -54,14 +54,12 @@ export const Timeline = () => {
             </h3>
 
             <h4 className="vertical-timeline-element-subtitle">
-              Independent
+              Planetzerone
             </h4>
 
             <p>
-              Delivered responsive UI and feature enhancements using React.js,
-              JavaScript, and Material UI. Integrated REST APIs for dynamic data
-              rendering, resolved frontend and API integration issues, developed reusable
-              components, and managed source code with Git.
+              Developed responsive frontend features using React.js, JavaScript, and Redux. 
+              Integrated REST APIs and built reusable components to improve functionality and user experience.
             </p>
           </VerticalTimelineElement>
 
