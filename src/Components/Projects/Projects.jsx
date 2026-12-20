@@ -51,7 +51,7 @@ export const Projects = () => {
 
               <div>
                 <a
-                  href="#"
+                  href="https://www.planetzerone.com/"
                   target="_blank"
                   rel="noreferrer"
                 >
